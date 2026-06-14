@@ -1,0 +1,120 @@
+/* basic reset so browsers don't add random spacing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, serif;
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #ffffff;
+    color: #111111;
+}
+
+h2 {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#subtitle {
+    font-size: 1em;
+    margin-bottom: 15px;
+}
+
+/* the list is centered on the page but the text inside is left-aligned */
+#rules-list {
+    display: inline-block;
+    text-align: left;
+    margin: 0 auto 15px auto;
+    padding-left: 20px;
+    font-size: 0.95em;
+}
+
+#rules-list li {
+    margin-bottom: 3px;
+}
+
+#prompt-text {
+    font-size: 0.95em;
+    margin-bottom: 8px;
+}
+
+/* the horizontal lines above and below the buttons */
+#hr-top,
+#hr-bottom {
+    width: 40%;
+    margin: 6px auto;
+    border: none;
+    border-top: 1px solid #333;
+}
+
+#buttons-container {
+    margin: 8px auto;
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+}
+
+/* style for all the game buttons and the play again button */
+#buttons-container button,
+#btn-play-again {
+    padding: 3px 10px;
+    font-size: 0.9em;
+    font-family: Georgia, serif;
+    background-color: #f0f0f0;
+    border: 1px solid #555;
+    cursor: pointer;
+}
+
+#buttons-container button:hover,
+#btn-play-again:hover {
+    background-color: #dcdcdc;
+}
+
+/* the grey box that shows the result after each game */
+#results-box {
+    display: inline-block;
+    text-align: left;
+    border: 1px solid #555;
+    background-color: #e8e8e8;
+    padding: 14px 24px;
+    margin: 14px auto 10px auto;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+#results-box p {
+    margin-bottom: 6px;
+}
+
+#results-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* win totals shown below the results box */
+#win-counter {
+    font-size: 0.95em;
+    text-align: center;
+    margin: 6px auto 10px auto;
+    line-height: 1.6;
+}
+
+#play-again-container {
+    margin-top: 6px;
+}
+
+#hr-play-again-top,
+#hr-play-again-bottom {
+    width: 40%;
+    margin: 6px auto;
+    border: none;
+    border-top: 1px solid #333;
+}
+
+/* hides elements until javascript shows them */
+.hidden {
+    display: none;
+}

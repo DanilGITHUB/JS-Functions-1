@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bear, Ninja, Hunter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Bear, Ninja, Hunter</h2>
+
+    <p id="subtitle">Play against the computer!</p>
+
+    <!-- the game rules -->
+    <ul id="rules-list">
+        <li>The Bear Beats the Hunter.</li>
+        <li>The Hunter beats the Ninja.</li>
+        <li>And the Ninja beats the Bear.</li>
+    </ul>
+
+    <p id="prompt-text">Click a button below to select your choice.</p>
+
+    <hr id="hr-top">
+
+    <!-- the three choice buttons -->
+    <div id="buttons-container">
+        <button id="btn-bear">Bear</button>
+        <button id="btn-ninja">Ninja</button>
+        <button id="btn-hunter">Hunter</button>
+    </div>
+
+    <hr id="hr-bottom">
+
+    <!-- shows what each side picked and who won, hidden until a game is played -->
+    <div id="results-box" class="hidden">
+        <p id="player-choice-display"></p>
+        <p id="computer-choice-display"></p>
+        <p id="winner-display"></p>
+    </div>
+
+    <!-- running win totals, hidden until a game is played -->
+    <div id="win-counter" class="hidden">
+        <p>Your Wins: <span id="player-wins">0</span></p>
+        <p>Computer Wins: <span id="computer-wins">0</span></p>
+    </div>
+
+    <!-- play again button, hidden until a game is played -->
+    <div id="play-again-container" class="hidden">
+        <hr id="hr-play-again-top">
+        <button id="btn-play-again">Play Again?</button>
+        <hr id="hr-play-again-bottom">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
